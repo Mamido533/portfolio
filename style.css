@@ -1,0 +1,590 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    justify-self: center;
+    width: 90%;
+    margin-top: 25px;
+    align-items: center;
+    padding: 10px 50px;
+    position: fixed;
+}
+
+.leftnav a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+    transition: all 0.3s linear;
+}
+.leftnav a:hover{
+    text-shadow: 1px 1px 3px white;
+
+}
+
+.rightnav ul {
+    display: flex;
+    gap: 25px;
+}
+
+.rightnav ul li a {
+    text-decoration: none;
+    list-style: none;
+    color: rgba(180, 180, 180, 0.653);
+    transition: all 0.3s linear;
+}
+
+.rightnav ul li a:hover {
+    color: white;
+}
+
+section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.rightsection {
+    width: 50%;
+}
+
+.rightsection img {
+
+    height: 100vh;
+    min-height: 500px;
+    width: 100%;
+    min-width: 400px;
+    object-fit: cover;
+}
+
+.rightsection .icons{
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    color: white;
+    position: absolute;
+    bottom: 110px;
+    right: 60px;
+    font-size: 20px;
+}
+#F{color: rgba(255, 255, 255, 0.666);}
+#I{color: rgba(255, 255, 255, 0.666)}
+#T{color: rgba(255, 255, 255, 0.666)}
+#P{color: rgba(255, 255, 255, 0.666)}
+#G{color: rgba(255, 255, 255, 0.666)}
+
+#F:hover {
+    color: rgb(106, 106, 255);
+}
+
+#T:hover {
+    color: rgb(106, 106, 255);
+}
+
+#I:hover {
+    color: orangered;
+}
+
+#P:hover {
+    color: orangered;
+}
+
+#G:hover {
+    color: blueviolet;
+}
+
+.RSB {
+    position: absolute;
+    color: rgb(233, 233, 233);
+    bottom: 100px;
+    right: 480px;
+}
+
+.RSB a {
+    text-decoration: none;
+    color: rgb(233, 233, 233);
+    border: 1px solid rgb(233, 233, 233);
+    padding: 15px 30px;
+    transition: all 0.3s linear;
+}
+
+.RSB a:hover {
+    background-color: rgb(233, 233, 233);
+    color: black;
+}
+
+.line {
+    position: absolute;
+    color: rgb(233, 233, 233);
+    bottom: 10px;
+    right: 148.1px;
+    font-weight: bold;
+}
+
+.leftsection {
+    background-color: rgb(233, 233, 233);
+    width: 50%;
+    height: 100vh;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.leftsection h4 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 19px;
+    color: rgb(158, 103, 2);
+}
+
+.leftsection .text {
+    width: 90%;
+    padding: 100px 60px;
+}
+
+.text h1 {
+    font-size: 50px;
+    margin-top: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+}
+
+.leftsection .button {
+    display: flex;
+    gap: 20px;
+}
+
+.button1{
+    text-decoration: none;
+    color: rgb(233, 233, 233);
+    background-color: black;
+    padding: 15px 30px;
+    margin-top: 50px;
+}
+
+.button1:hover {
+    background-color: rgb(158, 75, 2);
+}
+
+.button2 {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 15px 30px;
+    margin-top: 50px;
+}
+
+.button2:hover {
+    background-color: black;
+    color: rgb(233, 233, 233);
+}
+
+.aboutme {
+    height: 200vh;
+}
+
+.title {
+    position: relative;
+    top: 150px;
+    left: 80px;
+    width: fit-content;
+    height: fit-content;
+    margin-bottom: 20px;
+}
+
+.title .title1 {
+    color: rgba(171, 170, 170, 0.521);
+    position: relative;
+    font-size: 190px;
+}
+
+.title .title2 {
+    position: absolute;
+    top: 90px;
+    font-size: 20px;
+}
+
+.paragraph {
+    position: relative;
+    top: 120px;
+    width: 90%;
+    height: fit-content;
+    display: flex;
+    justify-self: center;
+}
+
+.paragraph p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+}
+
+.list {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    top: 200px;
+}
+
+.list ul {
+    list-style: none;
+}
+
+.list h2 {
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    font-weight: 300;
+    border-left: 5px solid rgb(158, 75, 2);
+    padding-left: 10px;
+    margin-bottom: 30px;
+}
+
+.list h4 {
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    transition: all 0.3s linear;
+}
+.list li h4:hover{
+    color: rgb(158, 75, 2);
+}
+
+.list p {
+    color: rgb(113, 113, 113);
+     transition: all 0.3s linear;
+}
+
+.list li {
+    padding: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.selectedworks {
+    margin-top: -100px;
+    height: 600vh;
+}
+
+.title3 {
+    position: relative;
+    top: 150px;
+    left: 80px;
+    width: fit-content;
+    height: fit-content;
+    margin-bottom: 20px;
+}
+
+.title3 .title4 {
+    color: rgba(171, 170, 170, 0.521);
+    position: relative;
+    font-size: 190px;
+}
+
+.title3 .title5 {
+    position: absolute;
+    top: 90px;
+    font-size: 20px;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 250px;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: 60px;
+}
+
+.image1 {
+    width: 700px;
+    height: 700px;
+    position: relative;
+}
+
+.image2 {
+    width: 700px;
+    height: 700px;
+}
+
+.image3 {
+    width: 700px;
+    height: 700px;
+}
+
+.image4 {
+    width: 700px;
+    height: 700px;
+}
+
+.image5 {
+    width: 700px;
+    height: 700px;
+}
+
+.image6 {
+    width: 700px;
+    height: 700px;
+}
+
+.images img {
+    width: 700px;
+    height: 700px;
+}
+
+.images .hover {
+    position: absolute;
+    color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    height: 700px;
+    width: 700px;
+    transition: all 0.3s linear;
+}
+
+.images .hover:hover {
+    background-color: black;
+    color: white;
+
+    p{
+        color: rgb(113, 113, 113);
+    }
+}
+
+.images h4 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: 900;
+    text-transform: capitalize;
+}
+
+.images p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 400px;
+    text-transform: capitalize;
+}
+
+.feeding {
+    margin-top: 140px;
+   }
+
+.feeding title {
+    text-transform: capitalize;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+.feeding img{
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+}
+.feeding .lists{
+    display: flex;
+    justify-content: space-around;
+  padding-top:80px ;
+}
+.lists ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.lists div p{
+    background-color: transparent;
+    width: 450px;
+    height: fit-content;
+    font-family: sans-serif;
+    font-size: 20px;
+    line-height: 30px;
+    padding: 40px 40px 0px;
+}
+.uh{
+    padding: 30px 0px 60px 0px;
+}
+.uh:hover{
+    border: 1px solid gray;
+    border-radius: 25px;
+}
+.stats{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 100px;
+    height: fit-content;
+    background-color: rgba(210, 210, 210, 0.44);
+    width: 99vw;
+}
+.stats div{
+    display: flex;
+    flex-direction: column;
+    padding: 120px 100px 0px 100px;
+}
+.stats h1{
+    font-size: 10rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+.stats h5{
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+.stats p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: rgb(82, 82, 82);
+}
+.stats .pad{
+    padding-bottom: 240px;
+}
+.title6 {
+    position: relative;
+    top: 150px;
+    left: 80px;
+    width: fit-content;
+    height: fit-content;
+    margin-bottom: 20px;
+}
+.getit{
+    background-color: rgb(17, 17, 17);
+    height: 165vh;
+    margin-top: 358px;
+    overflow: hidden;
+}
+
+.title6 .title7 {
+    color: rgba(171, 170, 170, 0.37);
+    position: relative;
+    font-size: 250px;
+}
+
+.title6 .title8 {
+    position: absolute;
+    top: 80px;
+    left: 20px;
+    font-size: 20px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 200;
+    font-size: 1.5rem;
+    font-weight: 100;
+}
+ footer{
+    position: relative;
+    top: 590px;
+    right: 100px;
+    display: flex;
+    gap: 35px;
+}
+.leftfooter{
+    width: 50%;
+}
+.rightfooter{
+    width: 50%;
+}
+.leftfooter p{
+    color: rgb(113, 113, 113);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+}
+.fbutton1{
+    text-decoration: none;
+    background-color: rgb(158, 46, 2);
+    display: flex;
+    justify-self: center;
+    margin-top: 60px;
+    padding: 35px 250px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 19px;
+    transition: all 0.3s linear;
+}
+.fbutton1:hover{
+    background-color: rgb(158, 75, 2);
+}
+.ficons{
+    display: flex;
+    gap: 25px;
+    margin-top: 100px;
+    list-style: none;
+    font-size: 30px;
+}
+.ficons li i{
+    color: rgb(113, 113, 113);
+}
+.flists{
+    display: flex;
+    gap: 80px;
+    list-style: none;
+}
+.flists h5{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+.flists li a{
+    text-decoration: none;
+    color: rgb(113, 113, 113);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    transition: all 0.3s linear;
+}
+.flists li a:hover{
+    color: white;
+}
+.rightfooter button{
+    display: flex;
+    justify-self: center;
+    margin-top: 50px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 35px 250px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    transition: all 0.3s linear;
+}
+.rightfooter button:hover{
+    background-color: white;
+    color: rgb(17, 17, 17);
+}
+.rightfooter p{
+    color: rgb(82, 82, 82);
+    margin-top: 100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+.rightfooter p a{
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s linear;
+}
+.rightfooter p a:hover{
+    color: rgb(158, 46, 2);
+}
+
+
